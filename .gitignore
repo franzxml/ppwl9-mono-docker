@@ -1,0 +1,37 @@
+# Dependencies
+node_modules
+
+# Lockfiles (pilih salah satu: commit bun.lock jika ingin reproducible install)
+# bun.lock
+
+# Logs
+logs
+*.log
+
+# Output / build
+dist
+out
+*.tgz
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Cache
+.cache
+*.tsbuildinfo
+.eslintcache
+
+# Editor
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
